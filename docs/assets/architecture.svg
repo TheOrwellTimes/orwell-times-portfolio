@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">The Orwell Times high-level architecture</title>
+  <desc id="desc">UIKit, Compose and responsive web connect to shared research presentation and a Node service boundary, which validates and caches dated public records. Personal planning data stays on the device.</desc>
+  <rect width="1100" height="460" rx="24" fill="#f5f1e8"/>
+  <g font-family="Georgia,serif" fill="#183b35" font-size="24">
+    <text x="44" y="55">Three clients. One evidence contract.</text>
+  </g>
+  <g stroke="#b4bfb5" fill="#fffefa" stroke-width="1.5">
+    <rect x="44" y="92" width="270" height="70" rx="12"/>
+    <rect x="44" y="184" width="270" height="70" rx="12"/>
+    <rect x="44" y="276" width="270" height="70" rx="12"/>
+    <rect x="392" y="172" width="286" height="94" rx="12"/>
+    <rect x="756" y="92" width="300" height="70" rx="12"/>
+    <rect x="756" y="184" width="300" height="70" rx="12"/>
+    <rect x="756" y="276" width="300" height="70" rx="12"/>
+  </g>
+  <g stroke="#247365" stroke-width="2" fill="none">
+    <path d="M314 127H350V219H392M314 219H392M314 311H350V219"/>
+    <path d="M678 219H718V127H756M678 219H756M678 219H718V311H756"/>
+  </g>
+  <g font-family="Verdana,sans-serif" font-size="18" fill="#183b35" text-anchor="middle">
+    <text x="179" y="134">iOS / UIKit</text>
+    <text x="179" y="226">Android / Compose</text>
+    <text x="179" y="318">Responsive web</text>
+    <text x="535" y="208">Shared research tools</text>
+    <text x="535" y="239" font-size="14">Explicit loading and coverage</text>
+    <text x="906" y="122">Node.js service boundary</text>
+    <text x="906" y="146" font-size="13">Validation / bounded upstream work</text>
+    <text x="906" y="213">Dated public records</text>
+    <text x="906" y="238" font-size="13">Sources / caches / saved editions</text>
+    <text x="906" y="305">Device-local planning</text>
+    <text x="906" y="330" font-size="13">No personal records in this demo</text>
+  </g>
+  <text x="44" y="414" font-family="Verdana,sans-serif" font-size="14" fill="#526a61">Portfolio overview only. No production addresses, credentials or private deployment details.</text>
+</svg>

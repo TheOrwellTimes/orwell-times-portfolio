@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Selected engineering samples for The Orwell Times: resilient public-record tools, explicit uncertainty and cross-platform presentation.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>The Orwell Times | Engineering Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script type="module" src="portfolio.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to interactive samples</a>
+  <header class="masthead">
+    <a class="wordmark" href="#">THE ORWELL TIMES<span>Engineering portfolio</span></a>
+    <nav aria-label="Portfolio navigation">
+      <a href="#samples">Explore the code</a>
+      <a href="#architecture">Architecture</a>
+      <button id="theme" type="button" aria-pressed="false">Dark theme</button>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div>
+        <p class="eyebrow">UIKit / Compose / Web / Node.js</p>
+        <h1 id="headline">Reliable data.<br><em>Honest interfaces.</em></h1>
+        <p class="intro">A civic information product built around a simple rule: a missing record is not a zero.</p>
+        <div class="actions">
+          <a class="button primary" href="https://theorwelltimes.com/the-party.html" target="_blank" rel="noopener noreferrer">Open the live product <span aria-hidden="true">&#8599;</span></a>
+          <a class="button" href="https://github.com/TheOrwellTimes/orwell-times-portfolio" target="_blank" rel="noopener noreferrer">Review selected source</a>
+        </div>
+      </div>
+      <aside class="hero-note" aria-label="Portfolio scope">
+        <span class="issue">A SMALL, REVIEWABLE SLICE</span>
+        <p>How do you make a research tool trustworthy when the source is slow, incomplete, or changing?</p>
+        <dl>
+          <div><dt>01</dt><dd>Model uncertainty explicitly.</dd></div>
+          <div><dt>02</dt><dd>Bound work. Keep useful records visible.</dd></div>
+          <div><dt>03</dt><dd>Separate projections from completed actions.</dd></div>
+        </dl>
+      </aside>
+    </section>
+    <div class="disclosure"><span class="dot" aria-hidden="true"></span><p><strong>Interactive engineering samples.</strong> All records and figures below are synthetic. No production API calls, account, analytics, or financial connection.</p></div>
+    <section id="samples" class="samples" aria-labelledby="samples-title">
+      <div class="section-heading"><p class="eyebrow">Try the edge cases</p><h2 id="samples-title">The decisions behind the screen.</h2></div>
+      <article class="panel evidence-panel">
+        <div class="panel-head"><span class="index">01 / EVIDENCE</span><a href="https://github.com/TheOrwellTimes/orwell-times-portfolio/blob/main/src/coverage.mjs" target="_blank" rel="noopener noreferrer">Read the model &#8599;</a></div>
+        <h3>Unknown is not zero.</h3>
+        <p>A successful request is not the same as complete evidence. Change the source coverage and watch the conclusion change.</p>
+        <label for="coverage-case">Synthetic source case</label>
+        <select id="coverage-case">
+          <option value="partial-empty">Incomplete query, no returned records</option>
+          <option value="complete-empty">Complete query, no positive records</option>
+          <option value="positive">Matched positive entry, duplicate and memo</option>
+          <option value="mismatch">Different recipient or reporting period</option>
+        </select>
+        <div class="result" id="coverage-result" aria-live="polite">
+          <span class="status" id="coverage-status">Unknown coverage</span>
+          <strong id="coverage-value">Not established</strong>
+          <p id="coverage-explanation">Incomplete evidence does not establish absence.</p>
+          <span class="small" id="coverage-count">0 verified non-memo entries</span>
+        </div>
+        <details><summary>Inspect the synthetic input</summary><pre id="coverage-input"></pre></details>
+      </article>
+      <article class="panel">
+        <div class="panel-head"><span class="index">02 / RESILIENCE</span><a href="https://github.com/TheOrwellTimes/orwell-times-portfolio/blob/main/src/upstream-gate.mjs" target="_blank" rel="noopener noreferrer">Read the gate &#8599;</a></div>
+        <h3>Slow source. Usable screen.</h3>
+        <p>A local simulation passes synthetic responses through the selected gate. No network request is made.</p>
+        <div class="state-controls" role="group" aria-label="Simulate an upstream state">
+          <button id="healthy" type="button">Healthy response</button>
+          <button id="limited" type="button">Simulate HTTP 429</button>
+          <button id="retry" type="button" disabled>Retry during cooldown</button>
+          <button id="advance" type="button" disabled>Advance 60 seconds</button>
+        </div>
+        <div class="result" aria-live="polite">
+          <span class="status" id="source-status">Ready</span>
+          <strong id="source-value">Example summary stays visible.</strong>
+          <p id="source-message">Try a quota-exhausted response. A second request should not reach the simulated source.</p>
+          <span class="small" id="source-count">0 simulated source calls</span>
+        </div>
+        <p class="footnote">This gate shares cooldown within one instance. The production service has additional persistence and saved-record handling not included in this sample.</p>
+      </article>
+      <article class="panel ledger-panel">
+        <div class="panel-head"><span class="index">03 / PRIVACY &amp; ARITHMETIC</span><a href="https://github.com/TheOrwellTimes/orwell-times-portfolio/blob/main/src/ledger.mjs" target="_blank" rel="noopener noreferrer">Read the ledger &#8599;</a></div>
+        <div class="ledger-layout">
+          <div><h3>Scenarios aren't outcomes.</h3><p>Two completed reports of $30 make $60. The $360 annual scenario is a different measure, not additional achieved impact.</p>
+            <div class="form-grid"><label for="monthly">Synthetic monthly amount (USD)<input id="monthly" type="text" inputmode="decimal" maxlength="12" value="30.00"></label>
+            <label for="months">Completed reports: <output id="month-count" for="months">2</output><input id="months" type="range" min="1" max="12" value="2"></label></div>
+            <label class="check"><input id="reverse" type="checkbox">Reverse the most recent synthetic report</label>
+            <p id="ledger-error" class="error" role="alert"></p>
+          </div>
+          <div class="metrics" aria-live="polite"><div><span>Self-reported completed amount</span><strong id="completed">$60.00</strong><small>Completed reports only, minus reversals.</small></div><div><span>Annualized scenario</span><strong id="annualized">$360.00</strong><small>Monthly amount &times; 12. Not achieved savings.</small></div></div>
+        </div>
+      </article>
+    </section>
+    <section id="architecture" class="architecture" aria-labelledby="architecture-title">
+      <div class="section-heading"><p class="eyebrow">System overview</p><h2 id="architecture-title">Native at the edges.<br>Consistent at the data boundary.</h2></div>
+      <img src="assets/architecture.svg" alt="iOS, Android and responsive web connect to shared research presentation, a service boundary, dated public records and local planning." loading="lazy" width="1100" height="460">
+      <p class="footnote">High-level production architecture, not infrastructure configuration. The standalone samples above do not connect to production services.</p>
+    </section>
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading"><p class="eyebrow">Actual shared application UI</p><h2 id="gallery-title">One rule, across themes.</h2><p>These are product test screenshots with synthetic QA amounts, not personal spending records.</p></div>
+      <div class="screenshots"><figure><img src="assets/app-light.png" alt="Light-mode product dashboard showing synthetic completed amount $60 and annual scenario $360." loading="lazy" width="902" height="490"><figcaption>Desktop / light. Completed and projected amounts stay separate.</figcaption></figure><figure class="phone"><img src="assets/app-dark.png" alt="Phone dark-mode product dashboard with the same synthetic $60 completed and $360 scenario." loading="lazy" width="280" height="515"><figcaption>Phone / dark. Same definitions, compact presentation.</figcaption></figure></div>
+    </section>
+    <section class="review-note"><p class="eyebrow">For code reviewers</p><h2>Small enough to inspect.<br>Specific enough to discuss.</h2><p>The repository includes deterministic tests, source-only UIKit and Compose examples, and notes on trade-offs and limits. The full application and its Git history remain private.</p><a class="button primary" href="https://github.com/TheOrwellTimes/orwell-times-portfolio" target="_blank" rel="noopener noreferrer">Open the portfolio repository &#8599;</a></section>
+  </main>
+  <footer><span>THE ORWELL TIMES / ENGINEERING PORTFOLIO</span><span>Synthetic demo. Inputs stay in this page.</span></footer>
+</body>
+</html>

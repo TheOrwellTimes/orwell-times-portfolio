@@ -1,0 +1,13 @@
+{
+  "name": "orwell-times-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Selected engineering samples and a synthetic interactive demo for The Orwell Times.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node scripts/serve.mjs",
+    "audit:public": "node scripts/audit-public.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
