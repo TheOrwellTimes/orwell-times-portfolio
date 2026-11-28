@@ -8,3 +8,6 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 .hero h1{font-size:clamp(2.5rem,5.3vw,4.5rem);max-width:17ch;text-wrap:balance}
 .hero h1 em{display:block;margin-top:.22em;font-size:.77em;line-height:1.16}
+.ledger-layout>div,.form-grid input,.metrics>div{min-width:0}
+.metrics strong{overflow-wrap:anywhere}
+@media(max-width:360px){.form-grid,.metrics{grid-template-columns:minmax(0,1fr)}}
