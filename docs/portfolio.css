@@ -7,7 +7,8 @@
 @media(max-width:640px){.masthead,main,footer{padding-inline:20px}.masthead{align-items:flex-start;min-height:138px;padding-top:24px;flex-direction:column;gap:16px;padding-bottom:20px}nav{width:100%;gap:20px;font-size:10px}nav button{margin-left:auto;font-size:10px}.wordmark{font-size:12px}.hero{grid-template-columns:1fr;padding:48px 0 36px;gap:32px}h1{font-size:52px}.hero-note{transform:none}.hero-note>p{font-size:24px}.intro{font-size:15px}.button{font-size:11px}.actions{gap:10px}.samples{grid-template-columns:1fr;padding-top:40px}.panel h3{font-size:30px}.ledger-layout{grid-template-columns:1fr;gap:16px}.form-grid{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:1fr 1fr}.metrics strong{font-size:34px}.metrics>div{padding-left:12px}.panel-head .index{font-size:10px}.screenshots{grid-template-columns:1fr;gap:18px}.screenshots .phone{max-width:250px}.architecture>img{border-radius:8px}footer{align-items:flex-start;flex-direction:column;padding-block:24px;gap:10px}.architecture{padding-bottom:40px}.gallery{padding-bottom:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 .hero h1{font-size:clamp(2.5rem,5.3vw,4.5rem);max-width:17ch;text-wrap:balance}
+.hero h1 .project-name{white-space:nowrap}
 .hero h1 em{display:block;margin-top:.22em;font-size:.77em;line-height:1.16}
 .ledger-layout>div,.form-grid input,.metrics>div{min-width:0}
 .metrics strong{overflow-wrap:anywhere}
-@media(max-width:360px){.form-grid,.metrics{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:360px){.hero h1{font-size:clamp(1.625rem,9.4vw,2.25rem)}.form-grid,.metrics{grid-template-columns:minmax(0,1fr)}}
