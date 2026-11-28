@@ -1,10 +1,12 @@
 # The Orwell Times | Engineering Portfolio
 
-A selected look at the engineering behind a civic information app for **iOS,
-Android, and the web**. This repository is a small, standalone showcase, not
-the full application's source code or deployment history.
+**I built The Orwell Times for iOS, Android, and the web.** This portfolio
+shows how the app handles incomplete public records, upstream limits, and
+local planning data. It contains selected engineering samples, not the full
+application source or deployment history.
 
-**[Try the live product](https://theorwelltimes.com/the-party.html)**
+**[Open the interactive portfolio demo](https://theorwelltimes.github.io/orwell-times-portfolio/)**
+| [Try the live product](https://theorwelltimes.com/the-party.html)
 | [Architecture](docs/architecture.md)
 | [Engineering decisions](docs/engineering-notes.md)
 | [Selected code](src/)
@@ -24,7 +26,7 @@ The native files illustrate integration patterns; they are not complete apps.
 
 ## Interactive Demo
 
-The [demo source](docs/index.html) lets reviewers change evidence coverage,
+The [hosted demo](https://theorwelltimes.github.io/orwell-times-portfolio/) lets reviewers change evidence coverage,
 simulate source failures, switch themes and compare completed amounts with
 annual scenarios. **All demo records and amounts are synthetic.** No production
 API, account, key, analytics service or financial connection is used.
