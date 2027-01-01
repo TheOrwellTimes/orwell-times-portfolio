@@ -1,15 +1,39 @@
 # The Orwell Times | Engineering Portfolio
 
 **I built The Orwell Times for iOS, Android, and the web.** This portfolio
-shows how the app handles incomplete public records, upstream limits, and
-local planning data. It contains selected engineering samples, not the full
-application source or deployment history.
+pairs a before-and-after tour of the website with selected code for handling
+incomplete public records, upstream limits and local planning data.
 
 **[Open the interactive portfolio demo](https://theorwelltimes.github.io/orwell-times-portfolio/)**
 | [Try the live product](https://theorwelltimes.com/the-party.html)
 | [Architecture](docs/architecture.md)
 | [Engineering decisions](docs/engineering-notes.md)
 | [Selected code](src/)
+
+## 2027 / Project 01: The Orwell Times website redesign
+
+I redesigned the site around three things people come to do: research public
+records in **The Party**, read and save stories in **Newspeak**, and watch
+broadcasts in **Room 101**. Each section uses the same masthead and navigation.
+
+**[Compare all three sections in the interactive viewer](https://theorwelltimes.github.io/orwell-times-portfolio/#redesign)**
+
+| The Party: original | The Party: redesign |
+| --- | --- |
+| [![Original Power Map with the voting lookup below it](docs/assets/redesign/party-original.png)](docs/assets/redesign/party-original.png) | [![Redesigned Power Map with a row of six research tools and a highlighted legislative branch](docs/assets/redesign/party-dark.png)](docs/assets/redesign/party-dark.png) |
+
+I moved the research tools into a single navigation row. The selected tool and
+branch stay visible while readers explore records. In both themes, the icons
+change contrast with the selected background.
+
+| Website screenshots | Original | Redesign |
+| --- | --- | --- |
+| The Party | [Dark](docs/assets/redesign/party-original.png) | [Light](docs/assets/redesign/party-light.png) / [Dark](docs/assets/redesign/party-dark.png) |
+| Newspeak | [Dark](docs/assets/redesign/newspeak-original.png) | [Light](docs/assets/redesign/newspeak-light.png) / [Dark](docs/assets/redesign/newspeak-dark.png) |
+| Room 101 | [Dark](docs/assets/redesign/room101-original.png) | [Light](docs/assets/redesign/room101-light.png) / [Dark](docs/assets/redesign/room101-dark.png) |
+
+These are screenshots of the website. The engineering demos below use synthetic
+records and run separately from the live product.
 
 ## What To Look At
 
@@ -42,7 +66,7 @@ npm run demo
 Open the localhost address printed by the demo server. The static `docs/`
 folder can also be hosted with GitHub Pages; no build step is required.
 
-## Product Screenshots
+## Planning Dashboard Screenshots
 
 The actual shared application UI, rendered with synthetic QA figures. These
 are test screenshots, not a person's spending records.

@@ -4,11 +4,55 @@ import {createUpstreamGate} from './lib/upstream-gate.mjs';
 
 const byId=id=>document.getElementById(id);
 const money=minor=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(minor/100);
+const pages=Array.from(document.querySelectorAll('[data-page]'));
+const versions=Array.from(document.querySelectorAll('[data-version]'));
+const descriptions={
+ party:{
+  original:'The voting lookup followed the Power Map in one long page.',
+  redesign:byId('view-note').textContent,
+ },
+ newspeak:{
+  original:'Reading controls, filters and the saved library shared one long feed.',
+  redesign:'I separated the live feed, daily briefs, followed sources and saved stories so readers can go straight to their library.',
+ },
+ room101:{
+  original:'The broadcast player sat below a row of navigation, help and policy links.',
+  redesign:'I moved secondary links into a menu and gave the broadcast player more space below the eye masthead.',
+ }
+};
+const labels={original:'Original (dark)',light:'Light redesign',dark:'Dark redesign'};
+let page=pages.find(button=>button.getAttribute('aria-pressed')==='true');
+let version='light';
+
+function showDesign(){
+ const key=page.dataset.page;
+ const path='assets/redesign/'+key+'-'+version+'.png';
+ const title=page.textContent+' / '+labels[version];
+ for(const button of pages)button.setAttribute('aria-pressed',String(button===page));
+ for(const button of versions)button.setAttribute('aria-pressed',String(button.dataset.version===version));
+ byId('preview').alt=title+' screenshot';
+ byId('preview').src=byId('full-size').href=path;
+ byId('view-label').textContent=title+'.';
+ byId('view-note').textContent=descriptions[key][version==='original'?'original':'redesign'];
+}
+for(const button of pages)button.addEventListener('click',()=>{
+ page=button;
+ showDesign();
+});
+for(const button of versions)button.addEventListener('click',()=>{
+ version=button.dataset.version;
+ showDesign();
+});
+for(const group of document.querySelectorAll('#redesign [role="group"]'))group.hidden=false;
+
 byId('theme').addEventListener('click',event=>{
  const dark=document.documentElement.dataset.theme!=='dark';
  document.documentElement.dataset.theme=dark?'dark':'light';
  event.currentTarget.textContent=dark?'Light theme':'Dark theme';
- event.currentTarget.setAttribute('aria-pressed',String(dark));
+ if(version!=='original'){
+  version=document.documentElement.dataset.theme;
+  showDesign();
+ }
 });
 
 function updateCoverage(){

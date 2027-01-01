@@ -3,20 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="I built The Orwell Times for iOS, Android, and the web. Explore interactive engineering demos, code samples, and the architecture behind the app.">
+  <meta name="description" content="I built The Orwell Times for iOS, Android, and the web. Compare the original website with the 2027 redesign, try the engineering demos, and review selected code.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
   <title>The Orwell Times | Engineering Portfolio</title>
-  <link rel="stylesheet" href="portfolio.css?v=title-wrap">
-  <script type="module" src="portfolio.mjs"></script>
+  <link rel="icon" type="image/svg+xml" href="assets/eye.svg">
+  <link rel="stylesheet" href="portfolio.css?v=redesign-2027">
+  <script type="module" src="portfolio.mjs?v=redesign-2027"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to interactive samples</a>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <a class="wordmark" href="#">THE ORWELL TIMES<span>Engineering portfolio</span></a>
     <nav aria-label="Portfolio navigation">
-      <a href="#samples">Explore the code</a>
+      <a href="#redesign">Redesign</a>
+      <a href="#samples">Demos</a>
       <a href="#architecture">Architecture</a>
-      <button id="theme" type="button" aria-pressed="false">Dark theme</button>
+      <button id="theme" type="button">Dark theme</button>
     </nav>
   </header>
   <main id="main">
@@ -26,19 +28,34 @@
         <h1 id="headline">I built <span class="project-name">The Orwell Times</span> <em>for iOS, Android, and the web</em></h1>
         <p class="intro">The Orwell Times helps people explore public records and see what the data does and doesn't tell us.</p>
         <div class="actions">
-          <a class="button primary" href="https://theorwelltimes.com/the-party.html" target="_blank" rel="noopener noreferrer">Open the live product <span aria-hidden="true">&#8599;</span></a>
-          <a class="button" href="https://github.com/TheOrwellTimes/orwell-times-portfolio" target="_blank" rel="noopener noreferrer">Review selected source</a>
+          <a class="button primary" href="https://theorwelltimes.com/the-party.html" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">&#8599;</span></a>
+          <a class="button" href="https://github.com/TheOrwellTimes/orwell-times-portfolio" target="_blank" rel="noopener noreferrer">Code samples</a>
         </div>
       </div>
-      <aside class="hero-note" aria-label="Portfolio scope">
-        <span class="issue">A SMALL, REVIEWABLE SLICE</span>
-        <p>How do you make a research tool trustworthy when the source is slow, incomplete, or changing?</p>
-        <dl>
-          <div><dt>01</dt><dd>Model uncertainty explicitly.</dd></div>
-          <div><dt>02</dt><dd>Bound work. Keep useful records visible.</dd></div>
-          <div><dt>03</dt><dd>Separate projections from completed actions.</dd></div>
-        </dl>
-      </aside>
+      <section class="redesign" id="redesign" aria-labelledby="redesign-title">
+        <p class="eyebrow">2027 / Project 01</p>
+        <h2 id="redesign-title">Website redesign</h2>
+        <div class="views" role="group" aria-label="Website section" hidden>
+          <button type="button" data-page="party" aria-pressed="true">The Party</button>
+          <button type="button" data-page="newspeak" aria-pressed="false">Newspeak</button>
+          <button type="button" data-page="room101" aria-pressed="false">Room 101</button>
+        </div>
+        <figure>
+          <a id="full-size" href="assets/redesign/party-light.png" target="_blank" rel="noopener noreferrer">
+            <img id="preview" src="assets/redesign/party-light.png" width="1440" height="1080" alt="The Party, light redesign: the Power Map and the selected Legislative branch.">
+            <span>Full size <span aria-hidden="true">&#8599;</span></span>
+          </a>
+          <div class="versions" role="group" aria-label="Compare website designs" hidden>
+            <button type="button" data-version="original" aria-pressed="false">Original</button>
+            <button type="button" data-version="light" aria-pressed="true">Redesign: light</button>
+            <button type="button" data-version="dark" aria-pressed="false">Redesign: dark</button>
+          </div>
+          <figcaption aria-live="polite" aria-atomic="true">
+            <strong id="view-label">The Party / Light redesign.</strong>
+            <span id="view-note">I grouped six research tools into one row and made the selected tool and branch stand out.</span>
+          </figcaption>
+        </figure>
+      </section>
     </section>
     <div class="disclosure"><span class="dot" aria-hidden="true"></span><p><strong>Interactive engineering samples.</strong> All records and figures below are synthetic. No production API calls, account, analytics, or financial connection.</p></div>
     <section id="samples" class="samples" aria-labelledby="samples-title">

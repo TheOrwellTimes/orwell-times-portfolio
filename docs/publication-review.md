@@ -19,8 +19,9 @@ unexpected email addresses, phone-like contact details and forbidden file types.
 It checks PNG metadata chunks for unexpected embedded text. This reduces risk;
 it is not a guarantee that a scanner can detect every form of sensitive data.
 
-The visible screenshots were reviewed separately and show only synthetic
-financial QA figures. The intentionally public product link and project GitHub
+The website comparisons show the public interface, without account or user
+data. The planning dashboard screenshots show synthetic QA figures.
+The intentionally public product link and project GitHub
 handle are not personal contact details. The full application stays private.
 The static demo does not save or transmit input. A hosting provider may still
 process ordinary access logs under its own policies.

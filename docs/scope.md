@@ -4,7 +4,8 @@
 
 - Small JavaScript samples and deterministic Node tests.
 - Illustrative UIKit and Compose state-presentation snippets.
-- A static, synthetic interactive demonstration.
+- A static comparison of the original and redesigned website in three sections.
+- Interactive engineering demonstrations with synthetic inputs.
 - High-level architecture, trade-offs and privacy review notes.
 - Product UI screenshots with synthetic QA amounts.
 - A link to the existing public product website.
@@ -21,7 +22,8 @@
 
 ## Demo Limits
 
-All figures and example identities are synthetic. The simulated source-failure
+The website viewer uses public UI screenshots, not live queries. Engineering
+examples use synthetic figures and identities. The simulated source-failure
 control does not exercise a real production API. The runnable unit tests validate
 the selected samples only. Native samples require their respective platform
 frameworks and are not a standalone build of the product. The live product is
